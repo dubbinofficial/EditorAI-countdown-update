@@ -1,0 +1,6 @@
+{
+  "name": "EditorAI",
+  "description": "EditorAI launch countdown to 5-6-2028.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
